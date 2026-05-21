@@ -1,0 +1,11 @@
+[project]
+name = "2048"
+version = "0.1.0"
+description = "A 2048 puzzle game"
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.20.0",
+]
