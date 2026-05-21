@@ -11,7 +11,7 @@
 <meta name="apple-mobile-web-app-title" content="2048">
 <meta name="theme-color" content="#faf8ef">
 
-<link rel="manifest" href="/manifest.json">
+<link rel="manifest" href="./manifest.json">
 
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -178,7 +178,7 @@ html, body {
 
 <script>
 if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('/sw.js');
+  navigator.serviceWorker.register('./sw.js');
 }
 
 const SIZE = 4;
